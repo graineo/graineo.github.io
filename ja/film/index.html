@@ -613,7 +613,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
   <section class="spektral" id="how-spektrafilm">
     <div class="label">しくみ</div>
     <h2>spektrafilm のしくみ</h2>
-    <p class="lead">フィルム風のルックの多くは、色を置き換えているだけです。Andrea Volpato の spektrafilm は、光の道筋をたどって計算します。</p>
+    <p class="lead">Andrea Volpato さんの spektrafilm は、フィルムと印画紙を通る光の経路を計算します。</p>
     <figure class="kette">
       <svg viewBox="0 0 800 96" role="img" aria-label="概念図：被写体、フィルムの層、ネガ、印画紙、画像" fill="none" stroke-linecap="round" stroke-linejoin="round">
         <g class="pfeile" stroke-width="1.5"><path d="M132 48h72M284 48h72M436 48h72M588 48h72"/><path d="M198 42l8 6-8 6M350 42l8 6-8 6M502 42l8 6-8 6M654 42l8 6-8 6"/></g>
@@ -631,15 +631,15 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
       <li><b>現像</b><span>濃度曲線に沿って色素ができます。粒状感は銀粒子から生まれ、明るい部分の周りにはハレーションが広がります。</span></li>
       <li><b>引き伸ばし</b><span>引き伸ばし機の光で印画紙に焼き付けるか、スライドとしてスキャンします。</span></li>
     </ol>
-    <p class="sp-nach">だから、シミュレートしたフィルムも本物のように反応します。露出、色温度、フィルター、印画紙に対して。</p>
+    <p class="sp-nach">そのため、シミュレートしたフィルムは露出、色温度、フィルター、印画紙に応じて変化します。</p>
     <p class="klein">spektrafilm は <a href="https://github.com/andreavolpato/spektrafilm">Andrea Volpato</a> によるもので、<span class="name">graineo</span> はその Rust 版（GPL-3.0）を使っています。フィルムデータ：CC BY-SA 4.0。</p>
   </section>
   <section class="abschnitt" id="darkroom">
     <figure class="abzug" data-zoom data-bildschirmfoto="darkroom" data-cam="Sigma sd Quattro · Kodak Portra 400" data-fx="暗室：Kodak Portra 400 を Portra Endura 印画紙に"><img src="../../img/darkroom.jpg" alt="暗室画面。左にフィルムの一覧、中央に雨粒の付いた葉、右に印画紙" loading="lazy" width="1600" height="981"><figcaption><span>DARKROOM</span>暗室：Kodak Portra 400 を Portra Endura 印画紙に</figcaption></figure>
     <div class="text">
       <div class="label">No. 3 · 暗室</div>
-      <h2>フィルムと印画紙を、実際のふるまいのままに。</h2>
-      <p>ネガフィルムと印画紙を選ぶだけ。<span class="name">graineo</span> が色素から印画紙までの工程全体を再現します。粒状感とハレーションはフィルターではなく、フィルムから生まれます。</p>
+      <h2>フィルムと印画紙を測定データから計算。</h2>
+      <p>ネガフィルムと印画紙を選ぶと、<span class="name">graineo</span> が色素から印画紙までの全工程を計算します。粒子とハレーションはフィルムのデータから生まれます。</p>
     </div>
   </section>
 
@@ -653,7 +653,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
 
   <section class="filmbogen" id="films">
     <div class="label">コンタクトシート</div>
-    <h2>ひとつのアプリで、たくさんのフィルムを。</h2>
+    <h2>数十種類のフィルム。</h2>
     <p class="klein" style="max-width:640px">1 枚ずつ異なるフィルムで。</p>
     <div class="bogen">
       <div class="reihe">
@@ -714,7 +714,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
   <section class="block" id="darkroom-features">
     <div class="fgroup" data-g="darkroom"><h3 class="fh">暗室</h3><div class="tiles">
       <article class="tile" data-bildschirmfoto="f-films"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/films.jpg" alt="白黒フィルムと印画紙のカーブが並ぶ暗室のフィルム棚" loading="lazy" width="1600" height="900"></div><h4>フィルム &amp; 印画紙</h4><p>数十種類のカラー・白黒フィルムと印画紙を、フィルムの色素濃度から再現。粒状感とハレーション付きです。フィルム棚では、各行にそのフィルムで仕上げた写真全体が表示され、見えている行から順に計算されます。</p></article>
-      <article class="tile" data-bildschirmfoto="f-teststrip"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/teststrip.jpg" alt="7 段階の露光のテストストリップを表示した暗室" loading="lazy" width="640" height="360"></div><h4>テストストリップ</h4><p>露光を変えたストリップをプリントして最良のものを選び、プレフラッシュとグレードを設定。本物の暗室と同じように。</p></article>
+      <article class="tile" data-bildschirmfoto="f-teststrip"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/teststrip.jpg" alt="7 段階の露光のテストストリップを表示した暗室" loading="lazy" width="640" height="360"></div><h4>テストストリップ</h4><p>露光段階を焼いて最適なものを選び、プリフラッシュと号数を決めます。</p></article>
       <article class="tile" data-bildschirmfoto="f-contact"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/contact.jpg" alt="山の湖を 3 種類の印画紙とすべてのグレードで並べたコンタクトシート" loading="lazy" width="1600" height="900"></div><h4>コンタクトシート</h4><p>1 枚の写真を、すべての印画紙とグレードで一度に。</p></article>
       <article class="tile"><div class="vis"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="14"/><path d="M24 10a14 14 0 0 1 0 28Z" fill="currentColor" fill-opacity=".35"/><path d="M6 24h4M38 24h4"/></svg></div><h4>覆い焼き &amp; 焼き込み</h4><p>引き伸ばし機の下と同じように、ブラシやグラデーションで部分的に明るくしたり暗くしたりできます。</p></article>
     </div></div>

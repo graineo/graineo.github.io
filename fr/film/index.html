@@ -613,7 +613,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
   <section class="spektral" id="how-spektrafilm">
     <div class="label">Comment ça marche</div>
     <h2>Comment fonctionne spektrafilm</h2>
-    <p class="lead">La plupart des looks argentiques ne font qu'échanger des couleurs. spektrafilm, d'Andrea Volpato, recalcule le chemin de la lumière.</p>
+    <p class="lead">spektrafilm d’Andrea Volpato recalcule le trajet de la lumière à travers le film et le papier.</p>
     <figure class="kette">
       <svg viewBox="0 0 800 96" role="img" aria-label="Schéma : scène, couches du film, négatif, papier, image" fill="none" stroke-linecap="round" stroke-linejoin="round">
         <g class="pfeile" stroke-width="1.5"><path d="M132 48h72M284 48h72M436 48h72M588 48h72"/><path d="M198 42l8 6-8 6M350 42l8 6-8 6M502 42l8 6-8 6M654 42l8 6-8 6"/></g>
@@ -631,15 +631,15 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
       <li><b>Développer</b><span>Des colorants le long des courbes de densité. Le grain vient des particules d'argent, le halo entoure les zones claires.</span></li>
       <li><b>Tirer</b><span>Tiré sur papier avec la lumière d'un agrandisseur, ou numérisé comme une diapositive.</span></li>
     </ol>
-    <p class="sp-nach">C'est pourquoi le film simulé réagit comme un vrai : à l'exposition, à la température de couleur, aux filtres, au papier.</p>
+    <p class="sp-nach">C’est pourquoi le film simulé change avec l’exposition, la température de couleur, les filtres et le papier.</p>
     <p class="klein">spektrafilm est l'œuvre d'<a href="https://github.com/andreavolpato/spektrafilm">Andrea Volpato</a> ; <span class="name">graineo</span> utilise son portage en Rust (GPL-3.0). Données des films : CC BY-SA 4.0.</p>
   </section>
   <section class="abschnitt" id="darkroom">
     <figure class="abzug" data-zoom data-bildschirmfoto="darkroom" data-cam="Sigma sd Quattro · Kodak Portra 400" data-fx="Chambre noire : Kodak Portra 400 sur papier Portra Endura"><img src="../../img/darkroom.jpg" alt="Vue Chambre noire avec la liste des films à gauche, une feuille couverte de gouttes de pluie au milieu et les papiers à droite" loading="lazy" width="1600" height="981"><figcaption><span>DARKROOM</span>Chambre noire : Kodak Portra 400 sur papier Portra Endura</figcaption></figure>
     <div class="text">
       <div class="label">No. 3 · Chambre noire</div>
-      <h2>Film et papier, tels qu'ils se comportent vraiment.</h2>
-      <p>Choisissez un film négatif et un papier ; <span class="name">graineo</span> recalcule toute la chaîne, des colorants jusqu'au papier. Le grain et le halo viennent du film, pas d'un filtre.</p>
+      <h2>Film et papier, calculés à partir de mesures.</h2>
+      <p>Choisissez un film négatif et un papier ; <span class="name">graineo</span> calcule toute la chaîne, du colorant au papier. Le grain et le halo naissent des données du film.</p>
     </div>
   </section>
 
@@ -653,7 +653,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
 
   <section class="filmbogen" id="films">
     <div class="label">Planche contact</div>
-    <h2>Une application, beaucoup de films.</h2>
+    <h2>Des dizaines de films.</h2>
     <p class="klein" style="max-width:640px">Chaque photo sur un film différent.</p>
     <div class="bogen">
       <div class="reihe">
@@ -714,7 +714,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
   <section class="block" id="darkroom-features">
     <div class="fgroup" data-g="darkroom"><h3 class="fh">Chambre noire</h3><div class="tiles">
       <article class="tile" data-bildschirmfoto="f-films"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/films.jpg" alt="Rayon de films de la chambre noire avec des films noir et blanc et des courbes de papier" loading="lazy" width="1600" height="900"></div><h4>Films &amp; papiers</h4><p>Des dizaines de films et de papiers couleur et noir et blanc, simulés à partir des densités des colorants, avec grain et halo. Dans l'étagère à films, chaque ligne montre votre photo avec ce film, les lignes visibles d’abord.</p></article>
-      <article class="tile" data-bildschirmfoto="f-teststrip"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/teststrip.jpg" alt="Chambre noire avec une bande d&#x27;essai de sept expositions" loading="lazy" width="640" height="360"></div><h4>Bande d'essai</h4><p>Tirez une bande d'essai, choisissez la meilleure exposition, puis réglez le pré-flashage et le grade. Comme en chambre noire.</p></article>
+      <article class="tile" data-bildschirmfoto="f-teststrip"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/teststrip.jpg" alt="Chambre noire avec une bande d&#x27;essai de sept expositions" loading="lazy" width="640" height="360"></div><h4>Bande d'essai</h4><p>Tirer une bande d’essai, choisir la meilleure exposition, puis prélumination et grade.</p></article>
       <article class="tile" data-bildschirmfoto="f-contact"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/contact.jpg" alt="Planche contact montrant un lac de montagne sur trois papiers, dans tous les grades" loading="lazy" width="1600" height="900"></div><h4>Planche contact</h4><p>Une image sur tous les papiers et tous les grades à la fois.</p></article>
       <article class="tile"><div class="vis"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="14"/><path d="M24 10a14 14 0 0 1 0 28Z" fill="currentColor" fill-opacity=".35"/><path d="M6 24h4M38 24h4"/></svg></div><h4>Éclaircir &amp; brûler</h4><p>Éclaircissez et assombrissez au pinceau ou avec un dégradé, comme sous l'agrandisseur.</p></article>
     </div></div>

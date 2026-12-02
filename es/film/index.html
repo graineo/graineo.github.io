@@ -613,7 +613,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
   <section class="spektral" id="how-spektrafilm">
     <div class="label">Cómo funciona</div>
     <h2>Cómo funciona spektrafilm</h2>
-    <p class="lead">La mayoría de los looks de película solo cambian colores. spektrafilm, de Andrea Volpato, recalcula el camino de la luz.</p>
+    <p class="lead">spektrafilm de Andrea Volpato recalcula el camino de la luz a través de la película y el papel.</p>
     <figure class="kette">
       <svg viewBox="0 0 800 96" role="img" aria-label="Esquema: escena, capas de la película, negativo, papel, imagen" fill="none" stroke-linecap="round" stroke-linejoin="round">
         <g class="pfeile" stroke-width="1.5"><path d="M132 48h72M284 48h72M436 48h72M588 48h72"/><path d="M198 42l8 6-8 6M350 42l8 6-8 6M502 42l8 6-8 6M654 42l8 6-8 6"/></g>
@@ -631,15 +631,15 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
       <li><b>Revelar</b><span>Colorantes a lo largo de las curvas de densidad. Grano a partir de partículas de plata, halo alrededor de las zonas claras.</span></li>
       <li><b>Ampliar</b><span>Con la luz de una ampliadora sobre el papel, o escaneada como diapositiva.</span></li>
     </ol>
-    <p class="sp-nach">Por eso la película simulada reacciona como una real: a la exposición, la temperatura de color, los filtros y el papel.</p>
+    <p class="sp-nach">Por eso la película simulada cambia con la exposición, la temperatura de color, los filtros y el papel.</p>
     <p class="klein">spektrafilm es de <a href="https://github.com/andreavolpato/spektrafilm">Andrea Volpato</a>; <span class="name">graineo</span> usa la versión en Rust (GPL-3.0). Datos de las películas: CC BY-SA 4.0.</p>
   </section>
   <section class="abschnitt" id="darkroom">
     <figure class="abzug" data-zoom data-bildschirmfoto="darkroom" data-cam="Sigma sd Quattro · Kodak Portra 400" data-fx="Cuarto oscuro: Kodak Portra 400 sobre papel Portra Endura"><img src="../../img/darkroom.jpg" alt="Cuarto oscuro con la lista de películas a la izquierda, una hoja con gotas de lluvia en el centro y papeles a la derecha" loading="lazy" width="1600" height="981"><figcaption><span>DARKROOM</span>Cuarto oscuro: Kodak Portra 400 sobre papel Portra Endura</figcaption></figure>
     <div class="text">
       <div class="label">No. 3 · Cuarto oscuro</div>
-      <h2>Película y papel, tal como se comportan de verdad.</h2>
-      <p>Elige película negativa y papel; <span class="name">graineo</span> recalcula toda la cadena, del colorante al papel. El grano y la halación vienen de la película, no de un filtro.</p>
+      <h2>Película y papel, calculados a partir de mediciones.</h2>
+      <p>Elige una película negativa y un papel; <span class="name">graineo</span> calcula toda la cadena, del colorante al papel. El grano y el halo salen de los datos de la película.</p>
     </div>
   </section>
 
@@ -653,7 +653,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
 
   <section class="filmbogen" id="films">
     <div class="label">Hoja de contactos</div>
-    <h2>Una app, muchas películas.</h2>
+    <h2>Decenas de películas.</h2>
     <p class="klein" style="max-width:640px">Cada foto en una película distinta.</p>
     <div class="bogen">
       <div class="reihe">
@@ -714,7 +714,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
   <section class="block" id="darkroom-features">
     <div class="fgroup" data-g="darkroom"><h3 class="fh">Cuarto oscuro</h3><div class="tiles">
       <article class="tile" data-bildschirmfoto="f-films"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/films.jpg" alt="Estante de películas del cuarto oscuro con películas en blanco y negro y curvas de papel" loading="lazy" width="1600" height="900"></div><h4>Películas y papeles</h4><p>Decenas de películas y papeles en color y en blanco y negro, simulados a partir de las densidades de los colorantes de la película, con grano y halación. En la estantería de películas, cada fila muestra tu foto con esa película, primero las visibles.</p></article>
-      <article class="tile" data-bildschirmfoto="f-teststrip"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/teststrip.jpg" alt="Cuarto oscuro con una tira de prueba de siete exposiciones" loading="lazy" width="640" height="360"></div><h4>Tira de prueba</h4><p>Positiva escalones de exposición, elige el mejor y ajusta después preexposición y gradación. Como en el cuarto oscuro.</p></article>
+      <article class="tile" data-bildschirmfoto="f-teststrip"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/teststrip.jpg" alt="Cuarto oscuro con una tira de prueba de siete exposiciones" loading="lazy" width="640" height="360"></div><h4>Tira de prueba</h4><p>Positivar una tira de exposiciones, elegir la mejor y después preexposición y grado.</p></article>
       <article class="tile" data-bildschirmfoto="f-contact"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/contact.jpg" alt="Hoja de contactos con un lago de montaña en tres papeles y todas las gradaciones" loading="lazy" width="1600" height="900"></div><h4>Hoja de contactos</h4><p>Una imagen en todos los papeles y gradaciones a la vez.</p></article>
       <article class="tile"><div class="vis"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="14"/><path d="M24 10a14 14 0 0 1 0 28Z" fill="currentColor" fill-opacity=".35"/><path d="M6 24h4M38 24h4"/></svg></div><h4>Aclarar y quemar</h4><p>Aclara y oscurece con pincel o degradado, como bajo la ampliadora.</p></article>
     </div></div>
