@@ -613,7 +613,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
   <section class="spektral" id="how-spektrafilm">
     <div class="label">How it works</div>
     <h2>How spektrafilm works</h2>
-    <p class="lead">Most film looks just swap colours. spektrafilm by Andrea Volpato retraces the path of the light.</p>
+    <p class="lead">spektrafilm by Andrea Volpato retraces the path of light through film and paper.</p>
     <figure class="kette">
       <svg viewBox="0 0 800 96" role="img" aria-label="Sketch: scene, film layers, negative, paper, picture" fill="none" stroke-linecap="round" stroke-linejoin="round">
         <g class="pfeile" stroke-width="1.5"><path d="M132 48h72M284 48h72M436 48h72M588 48h72"/><path d="M198 42l8 6-8 6M350 42l8 6-8 6M502 42l8 6-8 6M654 42l8 6-8 6"/></g>
@@ -631,15 +631,15 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
       <li><b>Developing</b><span>Dyes along the density curves. Grain from silver particles, halation around bright areas.</span></li>
       <li><b>Printing</b><span>Printed onto paper with an enlarger's light, or scanned as a slide.</span></li>
     </ol>
-    <p class="sp-nach">That is why the simulated film reacts like the real thing: to exposure, colour temperature, filters, paper.</p>
+    <p class="sp-nach">That is why the simulated film changes with exposure, colour temperature, filters and paper.</p>
     <p class="klein">spektrafilm is by <a href="https://github.com/andreavolpato/spektrafilm">Andrea Volpato</a>; <span class="name">graineo</span> uses its Rust port (GPL-3.0). Film data: CC BY-SA 4.0.</p>
   </section>
   <section class="abschnitt" id="darkroom">
     <figure class="abzug" data-zoom data-bildschirmfoto="darkroom" data-cam="Sigma sd Quattro · Kodak Portra 400" data-fx="Darkroom: Kodak Portra 400 on Portra Endura paper"><img src="../../img/darkroom.jpg" alt="Darkroom view with the list of films on the left, a leaf with raindrops in the middle and papers on the right" loading="lazy" width="1600" height="981"><figcaption><span>DARKROOM</span>Darkroom: Kodak Portra 400 on Portra Endura paper</figcaption></figure>
     <div class="text">
       <div class="label">No. 3 · Darkroom</div>
-      <h2>Film and paper, as they really behave.</h2>
-      <p>Pick a negative film and a paper; <span class="name">graineo</span> computes the whole chain, from dye to paper. Grain and halation come from the film, not from a filter.</p>
+      <h2>Film and paper, computed from measured data.</h2>
+      <p>Pick a negative film and a paper; <span class="name">graineo</span> computes the whole chain, from dye to paper. Grain and halation come from the film data.</p>
     </div>
   </section>
 
@@ -653,7 +653,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
 
   <section class="filmbogen" id="films">
     <div class="label">Contact sheet</div>
-    <h2>One app, many films.</h2>
+    <h2>Dozens of films.</h2>
     <p class="klein" style="max-width:640px">Each photo on a different film.</p>
     <div class="bogen">
       <div class="reihe">
@@ -714,7 +714,7 @@ i.neutral{background:#8d8676}i.look{background:var(--stift)}
   <section class="block" id="darkroom-features">
     <div class="fgroup" data-g="darkroom"><h3 class="fh">Darkroom</h3><div class="tiles">
       <article class="tile" data-bildschirmfoto="f-films"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/films.jpg" alt="Darkroom film shelf with black-and-white films and paper curves" loading="lazy" width="1600" height="900"></div><h4>Films &amp; papers</h4><p>Dozens of colour and black-and-white films and papers, simulated from the films' dye densities, with grain and halation. In the film shelf, every row shows your photo with that film, the visible rows first.</p></article>
-      <article class="tile" data-bildschirmfoto="f-teststrip"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/teststrip.jpg" alt="Darkroom with a test strip of seven exposures" loading="lazy" width="640" height="360"></div><h4>Test strip</h4><p>Print a strip of exposures, pick the best, then set preflash and paper grade. Just like in the darkroom.</p></article>
+      <article class="tile" data-bildschirmfoto="f-teststrip"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/teststrip.jpg" alt="Darkroom with a test strip of seven exposures" loading="lazy" width="640" height="360"></div><h4>Test strip</h4><p>Print a strip of exposures, pick the best, then set preflash and paper grade.</p></article>
       <article class="tile" data-bildschirmfoto="f-contact"><div class="vis" data-zoom data-cam="graineo"><img src="../../img/features/contact.jpg" alt="Contact sheet with a mountain lake on three papers in every grade" loading="lazy" width="1600" height="900"></div><h4>Contact sheet</h4><p>One picture on every paper and grade at once.</p></article>
       <article class="tile"><div class="vis"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="14"/><path d="M24 10a14 14 0 0 1 0 28Z" fill="currentColor" fill-opacity=".35"/><path d="M6 24h4M38 24h4"/></svg></div><h4>Dodge &amp; burn</h4><p>Dodge and burn with a brush or a gradient, just like under the enlarger.</p></article>
     </div></div>
