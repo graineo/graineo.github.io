@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>graineo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var lang = location.pathname.split("/")[1];
+  var known = { en: 1, es: 1, fr: 1, ja: 1 };
+  location.replace("https://graineo.app/" + (known[lang] ? lang + "/" : ""));
+})();
+</script>
+</head>
+<body>
+<p>graineo has moved to <a href="https://graineo.app/">graineo.app</a>.</p>
+</body>
+</html>

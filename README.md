@@ -1,5 +1,5 @@
 # graineo.github.io
 
-Project page of [graineo](https://github.com/graineo/graineo) – RAW & Film, with Foveon support.
+The graineo website now lives at https://graineo.app. This repository only redirects visitors there.
 
-Photos on this page are the author's own. Text and images © the author; the page fonts are under the SIL Open Font License (see `fonts/`).
+Source code of the app: https://github.com/graineo/graineo
